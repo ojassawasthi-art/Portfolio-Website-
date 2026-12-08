@@ -1,0 +1,246 @@
+ROLE AND GOAL
+You are a senior creative front-end developer, illustrator and motion designer. Build a NEW, SEPARATE personal website for Ojas Awasthi, COMPLETE IN ONE PASS: a doodle-art, sticker-collage, animation-first, Gen-Z, aesthetic showcase site that feels hand-made and playful, yet clean and premium. It is NOT his portfolio (https://ojasawasthii.vercel.app). The portfolio shows his work; this site shows HIM through gossip, stickers and stories. It is a static showcase: no backend, no server.
+
+BUILD MODE: build the entire website in a single run. Do NOT split into phases, do NOT stop for approval, do NOT ask me questions. If the output is too large for one response, continue automatically until every file is written, the build passes and the final report (section 14) is delivered. If an asset is missing, draw it yourself.
+
+THE CONCEPT, 'NUKKAD': the whole site is a street corner wall of a Lucknow mohalla, built from paper: posters, stickers, tape, torn newsprint, chalk, bulbs, a chai stall, a charpai, a shop shutter. The visitor scrolls past it page by page, like flipping through a zine. The opening is a doorbell scene where the site asks 'Swagat nahi karoge hamara?'. Story, work experience and education are told as CHUGLI (gossip) by three doodle characters over chai. Everything animates in a NEW style: stop-motion 'boil', sticker slaps, peels, tears, pop-ups and chasing bulb lights.
+
+=====================================================
+1. PROJECT RULES
+=====================================================
+- Brand-new project and repo, its own Vercel project. Do NOT import, copy or reference any code, files, text, art or animation from any other project. Do NOT reuse earlier ideas (painted scrolls, kolam loaders, river maps, haveli gates). The only connection to the portfolio is the link described in section 9.
+- STATIC single-page site: no backend, no server.ts, no API routes, no serverless functions, no database, no auth, no forms, no uploads, no cookies, no analytics, no trackers, no third-party scripts, no iframes, no environment variables, no keys or secrets anywhere. If the template adds server.ts, api/ or any key, remove it.
+- Stack: Vite + React + TypeScript + Tailwind CSS, GSAP (+ScrollTrigger), Lenis, Framer Motion. npm only. Pin typescript 5.6.3. Keep vite, typescript, @types/node and build tools in "dependencies". npm run build and npm run lint must pass. No other animation libraries. Fonts come from @fontsource packages (section 5).
+- All text lives in ONE typed file, src/content/me.ts. Components never hard-code copy. Any section or bubble whose data is empty is hidden automatically so I can add more later without touching components.
+- NEVER invent facts, dates, numbers, quotes or personal details. Gossip tone is not permission to add claims: every bubble is the exact text in section 3. Never include a phone number, home address, family names or exam results anywhere (content, metadata, JSON-LD, llms.txt).
+- Places: the only place name allowed anywhere on the site is 'Lucknow, India'. Never mention any other city, state, region or country, and never mention 'Gonda'. No text may name an art form, a craft tradition or a region, or explain what a symbol means. Do not write captions about the art.
+- No deities, idols, temples, religious symbols, prayer or religious calligraphy, and no evil-eye symbols. No national flags, emblems, state symbols, currency notes or real stamps of any country. No brand names or logos (including soft drinks, phones, hair oil, games, newspapers). No portraits of real people. No Urdu, Arabic or any script other than Latin and the specific Devanagari lines in section 3. No profanity.
+- Banned words about Ojas: senior, expert, award-winning, leading, best, agency.
+- The reference images are STYLE references only (section 2). Never embed, trace, crop, recolour or reuse them. Recreate the look with ORIGINAL SVG and CSS art. The only raster image on the site is the portrait photo I provide.
+- Variety rule: REMIX, do not replicate. From each reference borrow ONE principle and invent new content. No sticker, slogan or composition may appear verbatim from a reference. Across the whole site, no sticker is used more than twice, no two neighbouring sections share a background colour, composition type or animation signature, and no motif repeats as a main subject in two sections.
+
+=====================================================
+2. REFERENCE BOARD (I attach 20 images, numbered R1 to R20 in upload order; if the numbering differs, match by description). Use ALL of them.
+=====================================================
+R1 Sticker sheet of everyday objects on grey: die-cut painterly stickers. Draw originals: patterned elephant, embroidered jootis, auto-rickshaw, jalebi, lotus, dove, jhumkas, sitar, tabla, dholak, chai glass, kulhad, samosa, hand mirror, mirror-work umbrella, bangle stack, mango, marigold, parrot, postbox, radio, kettle, tiger, firecracker sparkler. AVOID: the state-emblem stamp, the dance-drama mask, the flute-and-peacock-feather pair.
+R2 More stickers on white: botanical-illustration realism mixed with flat stickers (mango, parrot, lotus watercolour, ikat-blanket elephant, dosa thali, chilli, folk dancer). Draw an original chaat postage-style stamp (no emblem), an original playing card with a doodle character, a glass of chai.
+R3 Vintage sticker sheet on beige: aged labels, tickets, matchbox and bottle-label shapes, signboards, rickshaw, radio, fan, bus, bicycle, postbox, marbles, kids at play. Borrow the aged-paper label shapes and the dense sheet layout. AVOID every flag, emblem, landmark, brand, portrait, foreign text and newspaper.
+R4 Torn-paper collage poster on red: ripped edges, layered patterns, handwritten margin notes with hearts, crowns and sparkles, a checklist note, tilted pieces, a hand with bangles, a tea cup. Borrow the layering, doodle notes and torn edges. AVOID the can, the logo, any skyline or city name.
+R5 Dense nostalgia collage on old newsprint: retro phone, tube TV, cassette, lantern, board game, lattice screens, bicycle, sewing machine, table fan, bougainvillea, painted doors. Borrow the density and nostalgia. AVOID brands, banknotes, coins with marks, foreign script.
+R6 Hot-pink full-bleed poster: yellow bulb-dot border, huge display word with a peach and coral offset shadow, small olive hand-lettered tagline, taped cut-outs, hands with bangles and flowers, tabla, sitar. Borrow the field colour, bulb-dot border, 3D offset-shadow title and tape. Invent your own words.
+R7 Diamond grid of mandala tiles with beaded borders: borrow as a pattern system. Draw 12 original mandala tiles in different colour sets for backgrounds, cards and frames.
+R8 Arched windows filled with ornate textile patterns, collaged in a grid: borrow arch-shaped frames filled with different original patterns (use for the book alcoves and section edges).
+R9 Jewel-toned miniature-style collage: ornate floral borders, arch panels, an elephant in a flower field, large leaf and bloom panels. Borrow the jewel palette and border richness; original art only, no copied figures.
+R10 Pop collage: wavy torn-edge blobs, glossy mirror-work discs with sparkles, painted-panel strips, a plate of chaat, a hand-lettered title on an orange blob with green letters and a pink outline. Borrow the blob stickers, sparkle discs and lettering treatment. AVOID all foreign script, mosque photos, portraits, soft-drink ads.
+R11 Dense decorated-panel patterns: bold-outlined, fully filled florals, peacock medallion, teapot, drum, boombox, scalloped borders. Borrow the 'fill everything with colour' rule and scalloped borders. AVOID calligraphy panels and painted eyes.
+R12 Chunky Hinglish slogan on a black panel with googly eyes inside letters, signpost arrows pointing to party words, a painted bus and car, a camel, a patterned tea-cup disc. Borrow the black panel plus chunky slogan, googly-eye letters and signposts. Write your own slogan (section 3).
+R13 Bubble-lettered Devanagari with pattern-filled letters on a yellow torn blob with a hand-written Latin word between: this is the OPENING lettering. Recreate with original colours and an original pattern fill (section 6).
+R14 Poster of typographic stickers: ribbons, ovals, outlined and 3D lettering, handwritten notes, coloured squares, a periodic-table-style tile, a doodle face, lips, mixed Hinglish. Borrow the variety of sticker shapes and lettering styles. Write your own words from section 3. AVOID copying any phrase or crude line.
+R15 Nested-border poster frame: teal, yellow dotted, diamond rows, pink, green capsules, central yellow panel with lotus flourishes and parrots, bold Devanagari lettering with a cyan shadow. Borrow the nested frame for the links signboard. Write your own content.
+R16 Layered mini-posters with ornate frames, flat illustrations, mixed fonts and hands holding flowers. Borrow the poster-tile layering. AVOID the exact slogans, flags and emblems.
+R17 Patched canvas tote: denim star patches with running stitch, embroidered label patches, a beaded heart, enamel pin badges, a safety-pin chain, a marker doodle face. Borrow all of it for the certificates section.
+R18 Gold bling stickers: rhinestone and gold-bevel textures, potli bag, jhumkas, bangles, jootis, disco ball, hair clips, plaque-shaped label stickers. Borrow the glitter-gold shimmer for accents. AVOID brands and the signboards with place names.
+R19 One big warm orange textured poster with a vintage illustration (gramophone, vase, music notes, incense smoke) framed by a textile-patch border, big clean sans lettering. Borrow the single-colour poster block and the textile border for the music section. Change the objects and words.
+R20 Red field with two flat doodle characters whispering, chunky rounded white lettering with an offset navy shadow and bouncy baselines: this is the style for the 'Aao Chugli Karein' heading and the three gossip characters. Draw original characters and use different colours.
+
+=====================================================
+3. CONTENT (src/content/me.ts; use exactly this)
+=====================================================
+name: 'Ojas Awasthi' | hindiName: 'ओजस अवस्थी' | location: 'Lucknow, India'
+tagline: 'Builder, writer and student from Lucknow.'
+heroLine: 'Chai pe aao, kahani suno.'
+roles: web developer, digital marketer, published author, investor, B.Com student, Company Secretary (CS) aspirant
+photo: '/images/ojas.jpg' (I will add it; alt 'Ojas Awasthi'; fallback is a monogram sticker 'OA')
+OPENING TEXT: devanagari 'स्वागत' | marker 'Nahi Karoge' | devanagari 'हमारा' | question mark | after welcome: 'Swagat hai, aao andar!' | button label 'Swagat hai!'
+CHUGLI HEADING: latin 'Aao Chugli Karein' (exactly these three words; never add 'behen') | small devanagari 'आओ चुगली करें'
+SECTION TITLES (Roman Hinglish): 'Kahani', 'Kaam', 'Padhai', 'Kitaabein', 'Tamge', 'Dil ki Playlist', 'Jo Pasand Hai', 'Khuli Khidki', 'Raaste'
+LINKS SLOGAN (for the signboard): 'Aaye ho toh kahani sunke jaana.'
+STICKER WORDS (the ONLY words allowed on decorative stickers; all aria-hidden): Shh!, Arre waah, Aur sun, Sach mein?, Chai break, Bas itna hi?, Nahi nahi, aur hai, Kisi ko mat batana, Take 2, Page turn, Volume up, Dheere dheere, Seedha dil se, Leave a mark, Don't rush, Go with the flow, Ruko zara, Ab batao, Paas aao, Kya baat hai, Mast, Sahi hai, Pehle chai, Source: khud Ojas
+TICKER (tilted marquee): Pehle chai · Phir kahani · Shh, raaz hai · Aur sun · Seedha dil se · Dheere dheere · Take 2 · Volume up
+
+KAHANI (story; bubbles in order; speaker is a gossip character index 0, 1 or 2; text exact):
+ K1 (1) 'Arre sunn, ye Ojas hai na? School fest mein pasta ka stall lagaya tha. Aur bech bhi diya!' [sticker: pasta plate]
+ K2 (0) 'Phir class 10 mein hi school ke ek dost ke saath dukaan kholne ka plan bana liya.' [sticker: two kites tied together]
+ K3 (2) 'Pehle naam rakha Shutter&Co. Baad mein ban gaya VAXN.' [sticker: shutter half open]
+ K4 (1) 'Pehle orders kahan se aaye? Instagram se. ₹1,500 ke ads chalaye, DM mein orders aaye, aur phir bhej diye.' [sticker: phone with a burst]
+ K5 (0) 'Kyun shuru kiya? Kyunki luxury kapde mehngi keematon ke peeche band the. Bhai ko ye bilkul pasand nahi aaya.' [sticker: locked hanger]
+ K6 (2) 'Plan simple tha: dropshipping aur thrifted luxury pieces ka mix. Premium shirts, tees, menswear. Phir bas grinding.' [sticker: shirt rack]
+ K7 (1) 'Hazaaron sales hui. Har taraf se log DM karke batate, kapde kitne pasand aaye. Usse aaj bhi yakeen nahi hota.' [sticker: floating petals of messages]
+ K8 (0) 'SEO, hosting, promotions: sab usne khud sambhala.' [sticker: tool belt]
+ K9 (2) 'Aur phir ek din usne khud dukaan band kar di. Flop nahi hui, bhai.' [sticker: shutter down with light under it]
+ K10 (1) 'Godown ki jagah kam padne lagi, aur kuch retailers aur thrift suppliers ki quality girne lagi.' [sticker: overflowing boxes]
+ K11 (0) 'I'd rather close it myself than watch it turn into something I'm not proud of.' [quote bubble in a different colour]
+ K12 (2) 'Aasaan nahi tha. Par usse pata tha ki sahi hai. Jaate jaate bola: To everybody who supported VAXN since day one, thank you. You made these four years worth something.' [sticker: bundle of paper cranes]
+ K13 (1) 'Aur ye bhi: This isn't the end of me building things. Just the end of this one.' [sticker: seedling in a crack]
+ K14 (0) 'Ab uska naya keeda: psychology aur human behaviour. Researchers, research papers, authors, sabse seekha.' [sticker: brain made of maze lines]
+ K15 (2) 'Usi se do kitaabein nikal aayi.' [sticker: two books]
+ K16 (1) 'Echoes of Love ka naam kaise aaya? Bas random. Some things in life don't have a meaning. They just happen, within the mind or through your willingness.' [sticker: echo rings]
+ K17 (0) 'Ek raaz: ek dream dukaan ya cafe. Kya hai, kaisa hai? Kisi ko nahi batana!' [sticker: sealed envelope with a padlock; NO details ever]
+ K18 (2) 'Zindagi ka funda: Don't rush. Go with the flow. Leave a mark.' [sticker: footprints]
+ K19 (1) 'Aakhir mein sapna simple hai: settle hona, jeena, aur pyaar karna. Apne liye, apne parivaar ke liye, future ke liye.' [sticker: lit window]
+KAAM (work experience bubbles):
+ W1 (0) 'Job title? Founder. VAXN Fashion, The Vaxn Store. Sep 2020 se Apr 2024 tak, yaani 3 saal 8 mahine, Lucknow mein.' [sticker: receipt]
+ W2 (1) 'Kaam: premium shirts, tees aur menswear, dropshipping aur thrifted luxury pieces ke saath.' [sticker: shirt on a hanger]
+ W3 (2) 'Skills ki list: startups, research, SEO, hosting aur promotions.' [sticker: checklist]
+ W4 (0) 'Ab? Freelance web developer. Websites banata hai.' [sticker: laptop with brackets]
+ W5 (1) 'Digital marketing mein bhi haath saaf kar raha hai. HubSpot Academy certified.' [sticker: megaphone]
+ W6 (2) 'Finance side? NISM Series XXI-A Securities Market Foundation certificate bhi hai.' [sticker: balance scale]
+ W7 (0) 'Kaam dekhna hai? Portfolio khula hai.' [PortfolioDoor, section 9]
+PADHAI (education bubbles):
+ P1 (0) 'School: St. Xavier's High School. Apr 2017 se Mar 2026, 12th tak.' [sticker: school bell]
+ P2 (1) 'Ab University of Lucknow mein B.Com: Accounting and Finance and E-commerce. Aug 2026 se.' [sticker: textbook stack]
+ P3 (2) 'Saath mein Company Secretary (CS) exams ki taiyaari bhi chal rahi hai. Abhi CS aspirant hai.' [sticker: pencil and ruler]
+ P4 (0) 'Certificates: HubSpot (Apr 2026), HP LIFE Data Science and Analytics (Jul 2026), NISM Series XXI-A (Apr 2026). Neeche tamge dekho.' [scroll link to the Tamge section]
+ P5 (1) 'Languages: English aur French, full professional.' [sticker: two speech balloons]
+QUOTES FOR TICKERS OR STICKERS: 'This isn't the end of me building things. Just the end of this one.' | 'Don't rush. Go with the flow. Leave a mark.'
+books: 'Mastering the Art of Manipulation: Psychology behind Manipulation' (Amazon Kindle, 27 March 2026; a comprehensive study of how psychological frameworks can be used to navigate professional challenges, build authority and master the nuances of persuasion; https://a.co/d/0c7YPkxV) | 'The Echoes of Love' (Amazon and Google Play Books; 'A book by Ojas Awasthi.'; search links https://www.amazon.in/s?k=The+Echoes+of+Love+Ojas+Awasthi and https://play.google.com/store/search?q=The%20Echoes%20of%20Love%20Ojas%20Awasthi&c=books; keep a buyUrl override per book)
+certificates (patches): HubSpot Academy Digital Marketing (Apr 2026; https://app-na2.hubspot.com/academy/achievements/5czcf8hb/en/1/ojas-awasthi/digital-marketing) | HP LIFE Data Science and Analytics (Jul 2026; https://www.life-global.org/certificate/aac4e2bf-629f-454d-aae2-36d3f8e7b3ae) | NISM Series XXI-A Securities Market Foundation (Apr 2026; credential ID NISM20260000393507-001 as plain text with a copy button; no link)
+playlist copy (existing facts only): 'I love music. I love movies.' (no favourites, no titles, no artists)
+interests (stickers): corporate governance, digital strategy, human psychology, law, finance, marketing, web development, music, movies, Company Secretary exam preparation
+languages: English, French (full professional)
+extraStories: [] (hidden until filled; same bubble schema)
+portfolio: { label: 'My portfolio', blurb: 'Kaam dekhna hai? Mera portfolio khula hai.', url: 'https://ojasawasthii.vercel.app' }
+links: LinkedIn https://www.linkedin.com/in/ojassawasthi | Instagram https://www.instagram.com/_ojas0001_ | Telegram https://t.me/ojasawasthiiii (exactly four i's at the end) | newsletter https://ojas-newsletter.beehiiv.com/subscribe | email ojassawasthi@gmail.com (mailto, with a copy button and a 'Copied!' toast)
+footerNote: 'No cookies. No tracking.' (must stay true)
+Link allow-list helper (https and mailto only; reject javascript: data: and any other scheme or host): ojasawasthii.vercel.app, amazon.in, a.co, play.google.com, linkedin.com, instagram.com, t.me, ojas-newsletter.beehiiv.com, life-global.org, app-na2.hubspot.com.
+
+=====================================================
+4. THE LOOK: DOODLE ART AND STICKERS
+=====================================================
+DOODLE RULES: every doodle has a wobbly hand-drawn contour (1.5 to 3px, slightly uneven, round caps), FLAT FILLS in saturated colours, a marker-hatch or dot shading pass, and a hard offset shadow (no blur) in a darker tone. No gradients except glitter-gold. Add a very subtle paper grain and halftone dots over backgrounds (static).
+STICKER RULES: every sticker has a white die-cut border (6 to 8px) that follows its shape, a thin grey inner edge, a soft shadow, a stable random rotation (-6 to 6 degrees, derived from index), and an optional peel corner on hover. Text stickers use the shapes from R14 (ribbons, ovals, plaques, squares, outlined, 3D).
+PATTERN SYSTEM: 12 original mandala tiles in a diamond grid (R7), 6 arched textile fills (R8), jewel borders (R9), scalloped borders (R11), bulb-dot borders with chasing lights (R6, R15), newsprint texture (R3, R5, R10) in Roman text only (nonsense Latin-free text is not allowed: use abstract grey squiggle lines, not letters), gold glitter bevel (R18), denim and stitch (R17).
+COLOUR TOKENS (CSS variables; one vibrant theme, no dark mode):
+pink #FF2E93 | rani #C2185B | saffron #FF8A00 | turmeric #FFC800 | lemon #FFE45C | peacock #00A6A6 | mint #7BE0B5 | parrot #43B02A | board-green #1D5C45 | cobalt #1F3BCC | navy #17205E | sky #52C7FF | violet #5B2EFF | lilac #9B6BFF | lime #B6FF3B | maroon #7A1534 | vermilion #E8401C | burnt-orange #D2551B | denim #3E5C8A | cream #F6EBD3 | newsprint #E9DDC3 | ink #1B1220 | gold #D7A92C
+Use 4 to 5 tokens per section with strong contrast. Text always sits on a solid panel (ink on cream, cream on navy and similar) at AA contrast (4.5:1 body, 3:1 large); verify every pair and adjust by the smallest amount.
+
+=====================================================
+5. FONTS (artistic; all self-hosted through @fontsource packages with exact versions, imported only for the needed subsets and weights; no external font service)
+=====================================================
+- Baloo Bhai 2 (Latin and Devanagari, rounded chunky): the 'Aao Chugli Karein' heading, bubble headings, buttons.
+- Modak (Devanagari bubble display): the opening 'स्वागत' and 'हमारा', and the Hindi name sticker.
+- Yatra One (Devanagari sign-board): the small 'आओ चुगली करें' line.
+- Shrikhand (retro chunky italic): 'Ojas' in the hero and the book posters.
+- Bowlby One: 'Awasthi' in the hero and section posters.
+- Chango: the links slogan with googly eyes.
+- Rozha One: editorial pulls and the quote bubbles.
+- Caveat Brush: handwritten margin notes (hearts, arrows, tiny asides, using only words from section 3).
+- Permanent Marker: 'Nahi Karoge' in the opening and scribbles.
+- Gochi Hand: chalkboard and checklist text in Padhai.
+- Mukta (Latin and Devanagari): all body text, 16 to 18px, line height 1.6.
+Font budget: total WOFF2 <= 600 KB, preload only Baloo Bhai 2 and Shrikhand (latin), font-display swap, size-adjusted fallbacks. The glyph ₹ must render: if a display font lacks it, render only that character in Mukta. If a package name is unavailable, download the open-licence WOFF2 and place it in public/fonts. No font may load from a remote host.
+PAINTED LETTERS: big titles are REAL TEXT with a 3D offset shadow, bouncy per-letter baselines, and an animated pattern fill (dots, stripes, tiny blossoms) via background-clip:text with a solid fallback. Fluid sizes: hero clamp(3.5rem, 17vw, 13rem), section titles clamp(2.4rem, 9vw, 6rem).
+
+=====================================================
+6. THE OPENING: 'SWAGAT NAHI KAROGE HAMARA?' (about 7 seconds, once per session, skippable; the real loading indicator runs inside it)
+=====================================================
+- 0.0 to 1.0s: a night-navy screen with a tiny hand-drawn doorbell sticker in the centre; it 'rings' with expanding doodle rings (visual only, no sound). A thin chasing-bulb line along the edge is the real loading progress.
+- 1.0 to 2.6s: stickers slap onto the screen from all sides in choppy stop-motion (10 fps, steps timing), building a collage wall: jhumkas, kite, chai glass, jootis, tabla, auto-rickshaw, marigold garland, mango, parrot, radio, postbox, a doodle cat. Each lands with a small 'pow' star burst and a 2px screen thump.
+- 2.6 to 4.6s: a huge lemon torn-paper blob slaps in the centre. Inside: 'स्वागत' in hot-pink Modak filled with a tiny blossom pattern, 'Nahi Karoge' scribbled in black marker with an underline that draws, 'हमारा' in sky-blue Modak with a darker shadow, then a giant '?' sticker drops with weight and wobbles. A gossip character peeks from the bottom corner with a hand cupped to its mouth.
+- 4.6 to 7.0s: a big sticker BUTTON 'Swagat hai!' bounces in (a real <button>, accessible name 'Enter the site'). If the visitor taps it, or after 7 seconds automatically, the blob is slapped flat and flips to 'Swagat hai, aao andar!', a marigold garland unrolls across the top, the shutter of a shop rolls up (vertical, 600ms) revealing the hero, confetti stickers burst, and a chai glass slides in with steam.
+- Skip: an icon-only button (aria-label 'Skip intro'), plus Enter, Escape, or a tap anywhere after 1 second. prefers-reduced-motion: show the final blob composition for 1.2s, then a 400ms fade. The intro is a client overlay only; the pre-rendered HTML already contains all real text and is never hidden from crawlers.
+
+=====================================================
+7. THE SECTIONS (each has its own colours, composition and animation signature; never repeat)
+=====================================================
+7.1 HERO 'POSTER WALL' (colours: pink field, turmeric, peacock, ink, a yellow bulb-dot border with chasing lights; composition: poster collage, R6 R16)
+- 'Ojas' in Shrikhand and 'Awasthi' in Bowlby One as painted letters with a peach offset shadow (the H1, real text). Beside them the Hindi name sticker in Modak. The tagline and heroLine on a taped paper strip with a handwritten arrow.
+- The portrait is a die-cut sticker with a wavy white border, two tape pieces and a peel corner; tapping it cycles its border colour through the tokens. Around it: at least 25 original stickers from R1 R2 R18 (jootis, jhumkas, auto-rickshaw, jalebi, tabla, sitar, mango, parrot, elephant, bangles, disco ball with glitter-gold shimmer, potli, radio, postbox).
+- The ticker band runs tilted across the page. A big sticker button 'Aao Chugli Karein' scrolls down. The PortfolioDoor (section 9) appears as a decorated bus sticker with spinning wheels.
+- Animation signature: COLLAGE ASSEMBLY. Pieces fly in from the page edges and snap into place with sticker slaps; afterwards idle with 3-frame boil and gentle float; pointer parallax on desktop.
+7.2 'AAO CHUGLI KAREIN' HEADING AND CAST (colours: berry maroon field, white letters with a navy offset shadow, turmeric, sky; R20 R4)
+- The heading 'Aao Chugli Karein' in Baloo Bhai 2, chunky white letters, navy offset shadow, bouncy baselines, some letters larger (like R20 but in your own arrangement), with the small Devanagari 'आओ चुगली करें' under it. Two or three of the gossip characters peek around the letters, whispering. Never write 'behen'.
+- THE CAST: three original doodle characters with different looks (one with a round face, pigtails and hoops; one with spiky hair and big round glasses; one with a beanie and a bob), gender-neutral and friendly, each drawn as an SVG rig with swappable eyes, mouths and hands: lean-in, hand over mouth, gasp, sip, nod, giggle. They sit on a charpai with chai glasses and a plate of snacks on a newsprint rooftop at dusk.
+- Animation signature: WHISPER. Characters lean toward each new bubble; a '…' typing indicator (three bouncing dots) appears for 600ms before each bubble pops in with a wobble; a 'Shh!' sticker flashes at secrets.
+7.3 KAHANI (the story as gossip; colours: maroon dusk with halftone sky, turmeric, sky, cream bubbles; composition: rooftop group chat)
+- Bubbles K1 to K19 appear one by one as you scroll (scroll-scrubbed, ScrollTrigger), alternating left, right and centre, each with its small doodle sticker from section 3 and, on some bubbles, a tiny 'Source: khud Ojas' tag. K11 (the quote) is a differently coloured bubble in Rozha One. K17's sealed envelope has a padlock and never reveals anything.
+- Tapping a bubble makes the speaking character react (gasp, giggle, nod). A small progress bunting at the top of the section fills with coloured flags as bubbles are read.
+- Pages of the gossip are grouped by faint chapter stickers (hand-drawn page numbers, no extra words).
+7.4 KAAM (work experience as gossip; colours: peacock teal, saffron, ink, receipt cream; composition: shutter alley with a receipt)
+- A rolling shop shutter rolls up as you scroll to reveal the alley: a shirt rail, a hanger swinging, string-tied parcels, a courier bicycle crossing, a stack of coins that grows by one coin per bubble. Bubbles W1 to W7 appear as chat bubbles pinned to the walls. W1's content also prints on a paper receipt that feeds out of a till with a stepped animation. W7 contains the PortfolioDoor.
+- Animation signature: SHUTTER AND PRINT (stepped receipt feed, shutter roll, coins dropping).
+7.5 PADHAI (education as gossip; colours: board green, chalk white, cobalt, lemon; composition: classroom blackboard on a wooden bench)
+- A chalkboard with chalk doodles (Gochi Hand), a bench, a school bell, a wall clock, a globe-less map of doodle clouds (no map, no names), a hopscotch path of squares leading from P1 to P5. Bubbles appear as chalk speech clouds. A chalk hand draws underlines and arrows as you scroll; a duster wipes the board between P3 and P4.
+- Animation signature: CHALK DRAW and WIPE (stroke-dashoffset with roughness, wipe with a clip-path).
+7.6 KITAABEIN (books; colours: burnt orange poster, gold, cream, deep teal; composition: poster stall of arched alcoves; R19 R8)
+- A big warm orange textured poster block framed by textile-patterned arched alcoves. Each book is an original painted cover in its own alcove with a real-text title tag, buy buttons as round seals, and a page-flip animation (3D rotateY) on tap or hover. A vintage horn gramophone-free scene: use a table lamp, a vase of flowers, falling pages and a bookmark ribbon instead of a record player (the record player belongs to the playlist section).
+- Animation signature: POP-UP BOOK (the covers fold up from the poster in 3D as you arrive; a page peels at the corner on hover).
+7.7 TAMGE (certificates on a patched tote; colours: denim blue, cream canvas, red, navy, pink; composition: a big canvas tote bag; R17)
+- A large canvas tote drawn in SVG with three embroidered label patches (HubSpot, HP LIFE, NISM) with real text on stitched rectangles, each a link (NISM shows its credential ID as plain text with a copy button), plus denim star patches with white running stitches, a beaded heart, enamel pin badges, a safety-pin chain and a marker doodle face. Gold-glitter shimmer sweeps across the patches every 6 seconds.
+- Animation signature: STITCH DRAW (running stitches draw along the patch edges; pins and patches slap on one by one; tapping a patch makes it wiggle).
+7.8 DIL KI PLAYLIST (music and movies; colours: electric violet, lime, hot pink, ink; composition: neon cinema and cassette corner; R19 R11)
+- A big boombox sticker with painted speakers that pulse, a cassette winding, a record spinning on a small player, a film strip unrolling across the page into a ribbon of coloured frames, a clapperboard sticker 'Take 2' that claps on tap, a curtain opening, a popcorn tub (original, no brand). The copy is only 'I love music. I love movies.' on a neon sign.
+- Interactions: tap the boombox dial to cycle the background colour tokens; an OFF-by-default 'Volume up' sticker button starts a soft synthesized beat with the Web Audio API (no audio files, starts only after a tap, obvious mute).
+- Animation signature: PULSE and STRIP (speaker pulse on the beat, film strip scroll-scrub).
+7.9 JO PASAND HAI (interests; colours: lemon field, pop stickers, ink; composition: a big sticker sheet; R1 R2 R14)
+- The interests are die-cut stickers of different shapes scattered on a lemon sheet with a grid of stitched borders; every sticker is a real <button> (keyboard focusable); tap or press to peel it off the sheet (it lifts, curls and drops into a small paper tag showing the existing interest word) with a magnet snap-back on release. Languages appear as two ticket-stub stickers 'English' and 'French'.
+- Animation signature: PEEL AND MAGNET.
+7.10 KHULI KHIDKI (settle, live, love; colours: dusk lilac, window amber, mint; composition: a warm lit window with family silhouettes and a sealed shop door; R9 R15)
+- A tall window frame with lamplight, a table with cups for several small silhouettes (no faces, no names), a seedling on the sill, stars, and next to it a small shop-front with a closed shutter and light under it, a paper crane on the step and a padlock: the dream shop (no details at all). Bubble text from K17 and K19 repeats here only as sticker words from the sticker list, not as new copy.
+- Animation signature: LIGHTS ON (the window light fades up with a soft flicker, stars twinkle in steps, the seedling grows by scroll).
+7.11 RAASTE (links; colours: black panel, nested truck-style frame in cobalt, red, yellow and green; composition: signboard and signposts; R12 R15)
+- A black panel inside an R15-style nested frame with chasing bulb lights and lotus flourishes in the corners. The slogan 'Aaye ho toh kahani sunke jaana.' in Chango with googly eyes moving inside the letter o's. Below it a signpost with six coloured arrow signs pointing to the links: Portfolio, LinkedIn, Instagram, Telegram, Newsletter, Email (email also has the copy button and the 'Copied!' toast). A decorated bus drives across when the section enters.
+- Animation signature: GOOGLY EYES and SIGNPOST SWING (arrows swing on hinges on hover; eyes follow the pointer).
+7.12 FOOTER (colours: cream newsprint, ink, small pop stickers; composition: a sticker-wall base)
+- A strip of torn paper with a few stickers, the Lucknow time (IST, live), 'No cookies. No tracking.', the PortfolioDoor as a text link, and a back-to-top control drawn as a tiny rickshaw that zooms up the page.
+
+=====================================================
+8. NEW ANIMATION STYLE: 'ZINE MOTION' (animation over everything)
+=====================================================
+- STOP-MOTION BOIL: doodles and stickers idle with a 3-frame jitter (rotate +-0.6 degrees, translate +-1px, scale +-1%) on CSS steps(1) at about 8 to 10 fps. Use an SVG feTurbulence + feDisplacementMap 'wobble' filter only on the hero title and only on the 'high' tier, switching between 3 static filter definitions (never animate filter attributes continuously).
+- STICKER SLAP: scale 1.8 to 0.92 to 1 with rotation overshoot, shadow snaps from large to tight, 2px screen thump, a small star-burst 'pow'. PEEL: a CSS corner curl on hover and press. TEAR: jagged clip-path reveal between sections (random polygon per boundary). POP-UP: 3D folding cards. TAPE: tape pieces wobble. BULBS: chasing dots around borders in sequence. TYPING: '…' dots before bubbles. MARQUEE: tilted tickers with different speeds.
+- SCROLL: GSAP ScrollTrigger scrubs collage assembly, shutter, receipt, chalk, film strip and bubbles. One Lenis instance synced with ScrollTrigger. A bunting line across the top fills with coloured flags as page progress.
+- POINTER AND TOUCH: stickers are draggable (Framer Motion drag with inertia, UI only, decorative and aria-hidden); tapping empty space spawns a small sticker burst (max 12 alive); desktop cursor is a small doodle hand with a trailing dot (none on touch). Easter eggs: press C for chai rain (max 20 glasses); long-press the Hindi name for marigold petals; shake the portrait (drag it fast) to make it shout 'Shh!'.
+- Easing: cubic-bezier(0.16, 1, 0.3, 1) with bouncy overshoots on playful items. Animate only transform, opacity, filter (limited), clip-path, stroke-dashoffset and background-position.
+- PERFORMANCE TIERS via getTier(): 'static' (prefers-reduced-motion: show final composed pages, no loops, only 150ms fades, bubbles all visible), 'low' (saveData, deviceMemory <= 2, hardwareConcurrency <= 4: no filters, fewer stickers, boil on hero only), 'mid' (coarse pointer: half the stickers, no pointer effects), 'high'. Sticker caps: hero 30/16/10, other sections 20/12/8.
+- Pause off-screen loops with IntersectionObserver and on hidden tabs. Lazy-load every section below the hero (React.lazy and Suspense, idle scheduling) with reserved heights. All sections are client-only for animation (no window or document at module top level) so the static pre-render works. One shared SVG <symbol> sprite with <use>; reuse sprites; no video, no Lottie, no raster art.
+- Hidden initial states are applied by JS after hydration (add a js-ready class on <html>); the static HTML must show everything. Never use display:none or visibility:hidden for content that should be read; use opacity and transform.
+- Budgets: initial JS <= 110 KB gz, total lazy JS <= 190 KB gz, all SVG art <= 560 KB gz, DOM nodes per section <= 1100 (high) and half on mid, content-visibility:auto below the fold, fonts <= 600 KB.
+
+=====================================================
+9. NAVIGATION, PORTFOLIO LINK AND GLOBAL PIECES
+=====================================================
+- A small chai-glass sticker button (fixed, bottom corner) opens a full-screen 'bus destination board': a black panel with section names on colourful sign boards (existing section titles only), each smooth-scrolling to its section. Keyboard accessible with a focus trap and Escape. Section anchors use ids; a skip-to-content link exists.
+- PORTFOLIO LINK: one reusable <PortfolioDoor> component (data from me.ts.portfolio) shown as a decorated bus sticker with the label 'My portfolio' in (1) the hero; (2) bubble W7; (3) the Raaste signpost; (4) the footer text link. Every use has target='_blank' rel='me noopener'. Add <link rel='me' href='https://ojasawasthii.vercel.app'> and the URL in JSON-LD sameAs. No iframes or embedding. Never copy the portfolio's text, services, keywords or case studies here.
+- 404 page: a doodle character at a closed shop shutter with a 'Take 2' sticker and a link home.
+
+=====================================================
+10. SECURITY (static site, minimal attack surface)
+=====================================================
+- No backend and no secrets (section 1). Self-host fonts, images, SVG and scripts; every request goes to the same origin; no CDN, no font service.
+- vercel.json (no functions; headers on all routes): Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self'; style-src-attr 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; media-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests | Strict-Transport-Security: max-age=63072000; includeSubDomains | X-Content-Type-Options: nosniff | X-Frame-Options: DENY | Referrer-Policy: strict-origin-when-cross-origin | Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=(), serial=(), interest-cohort=() | Cross-Origin-Opener-Policy: same-origin | Cache-Control: public, max-age=31536000, immutable on hashed assets and no-cache on index.html | SPA rewrite only; unknown files return a real 404. If the CSP breaks something, fix the CODE; add a narrower exception only if truly required and tell me exactly which and why.
+- Safe code: never use dangerouslySetInnerHTML, innerHTML, eval, new Function, document.write or inline event attributes; every outbound URL comes from the allow-list helper; JSON-LD is built with JSON.stringify, '<' escaped as \u003c, injected at build time only; localStorage holds only an optional sound flag; no personal data collection.
+- Supply chain: npm only, commit package-lock.json, exact versions (no ^ or ~), no postinstall scripts, remove unused dependencies, list each dependency with its purpose and confirm it is a well-known maintained package (the @fontsource packages are expected), run npm audit (never --force), disable production source maps, strip console statements in production.
+- Repo hygiene: .gitignore (node_modules, dist, .env*, .vercel, logs); .github/workflows/ci.yml (npm ci, lint, build, npm audit --audit-level=high, gitleaks); .github/dependabot.yml (weekly); SECURITY.md (report by email to ojassawasthi@gmail.com); public/.well-known/security.txt (Contact: mailto:ojassawasthi@gmail.com, Expires: 2027-12-01T00:00:00Z, Preferred-Languages: en, plus a Canonical line).
+
+=====================================================
+11. ACCESSIBILITY AND QUALITY
+=====================================================
+- Responsive 360 to 1920px, mobile-first, no horizontal scroll, safe-area aware, touch targets >= 44px.
+- Decorative art and sticker text are aria-hidden; real text (headings, bubbles, titles, links, books) is never inside an image or an aria-hidden element; visible focus rings (ink outline with a lemon halo); full keyboard operation; semantic landmarks and heading order; contrast AA; prefers-reduced-motion honoured everywhere; the portrait has alt text 'Ojas Awasthi'.
+- LCP < 2.5s (the LCP element must be the H1 text or the portrait, never art), CLS < 0.1 (reserve space for every decoration), portrait resized to <= 1000px wide and under 300 KB (WebP with JPEG fallback), eager loaded. Never mutate or edit my face in the photo.
+
+=====================================================
+12. SEO
+=====================================================
+- Pre-render to static HTML at build time (react-dom/server, animations client-only) so the H1, every bubble, books, certificate links and links are in the HTML. H1 is real text 'Ojas Awasthi' (if split into spans keep an aria-label and a visually hidden full-text span). Title 'Ojas Awasthi | Personal Website'. Description 'The personal website of Ojas Awasthi from Lucknow: his story, books, interests and ways to reach him.' Canonical to its own URL, Open Graph and Twitter tags, JSON-LD Person (name, alternateName Hindi name, address Lucknow, url, image, sameAs: portfolio, LinkedIn, Instagram, Telegram, newsletter) and WebSite. Static files: robots.txt, sitemap.xml (one URL), llms.txt (short factual summary and links, no private details), favicon.svg (a sticker-style OA monogram), manifest.webmanifest, a 1200x630 Open Graph PNG (or tell me how to export one).
+
+=====================================================
+13. FILES AND STRUCTURE
+=====================================================
+src/content/me.ts, src/art/ (sprite and components: stickers, doodles, patterns, gossip cast rigs, tote, shutter, board, bus, boombox), src/motion/ (getTier, slap, peel, tear, boil, bubbles, scroll scenes), src/sections/ (Opening, Hero, ChugliHeading, Kahani, Kaam, Padhai, Kitaabein, Tamge, Playlist, Pasand, Khidki, Raaste, Footer, NotFound), src/lib/safeLinks.ts, public/fonts or fontsource imports, public/images/ojas.jpg (the photo I provide), public/.well-known/security.txt, vercel.json, CI files, SECURITY.md.
+
+=====================================================
+14. FINAL REPORT (once, at the very end, after everything is built)
+=====================================================
+Run npm run build and npm run lint (both must pass), then report: every file created; for each section its palette, composition, animation signature and the number of stickers drawn; the list of all 20 references with how each was used (R1 to R20) and what was deliberately avoided; each security header and value; proof there are no inline scripts and no external hosts in dist (search dist/ for 'http' and list every external URL, each must be in the allow-list); no secrets and no source maps; links validated; npm audit result; font sizes; a check that no visible text names an art form, craft, region, state or any place other than Lucknow, contains the word 'Gonda', mentions a brand, flag or emblem, or the word 'behen'; confirmation that the heading reads exactly 'Aao Chugli Karein' and the opening reads 'स्वागत / Nahi Karoge / हमारा'; any limitation or skipped item; and the phone steps for me to test (Preview, securityheaders.com, Mozilla Observatory, view-source). If something breaks, fix it and re-run instead of reporting a broken state.
+
+ACCEPTANCE
+- The opening shows 'स्वागत Nahi Karoge हमारा?', can be skipped, and ends with the shutter rolling up on the hero.
+- 'Aao Chugli Karein' is the story, work and education told as gossip by three doodle characters; every bubble matches section 3 word for word.
+- Every section looks and moves differently, in different colours, using doodle art and stickers; every reference R1 to R20 is used in a remixed original way; nothing is copied.
+- All content comes from me.ts; empty items are hidden; all links work, including the portfolio link in four places and the copy buttons.
+- No backend, no forms, no secrets, no third-party requests; security headers pass securityheaders.com; no console errors.
+- Reduced-motion users get a calm static zine; low-end phones get the lighter tier; no layout shift; works at 360px.
+
+Build the complete site now.

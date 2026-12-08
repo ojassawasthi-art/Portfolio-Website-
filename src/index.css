@@ -1,0 +1,460 @@
+@import "tailwindcss";
+@import "./styles/fonts.css";
+
+:root {
+  --pink: #FF2E93;
+  --rani: #C2185B;
+  --saffron: #FF8A00;
+  --turmeric: #FFC800;
+  --lemon: #FFE45C;
+  --peacock: #00A6A6;
+  --mint: #7BE0B5;
+  --parrot: #43B02A;
+  --board-green: #1D5C45;
+  --cobalt: #1F3BCC;
+  --navy: #17205E;
+  --sky: #52C7FF;
+  --violet: #5B2EFF;
+  --lilac: #9B6BFF;
+  --lime: #B6FF3B;
+  --maroon: #7A1534;
+  --vermilion: #E8401C;
+  --burnt-orange: #D2551B;
+  --denim: #3E5C8A;
+  --cream: #F6EBD3;
+  --newsprint: #E9DDC3;
+  --ink: #1B1220;
+  --gold: #D7A92C;
+
+  --font-baloo: 'Baloo Bhai 2', 'Baloo Bhai 2 Fallback', system-ui, sans-serif;
+  --font-modak: 'Modak', 'Mukta', sans-serif;
+  --font-yatra: 'Yatra One', 'Mukta', serif;
+  --font-shrikhand: 'Shrikhand', 'Shrikhand Fallback', Georgia, serif;
+  --font-bowlby: 'Bowlby One', Impact, sans-serif;
+  --font-chango: 'Chango', Impact, sans-serif;
+  --font-rozha: 'Rozha One', Georgia, serif;
+  --font-caveat: 'Caveat Brush', cursive;
+  --font-marker: 'Permanent Marker', cursive;
+  --font-gochi: 'Gochi Hand', cursive;
+  --font-mukta: 'Mukta', 'Mukta Fallback', system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    background-color: var(--cream);
+    color: var(--ink);
+    font-family: var(--font-mukta);
+    font-size: 16px;
+    line-height: 1.6;
+    scroll-behavior: smooth;
+    overflow-x: clip;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: var(--cream);
+    color: var(--ink);
+    overflow-x: clip;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  *:focus-visible {
+    outline: 3px solid var(--ink);
+    box-shadow: 0 0 0 6px var(--lemon);
+    outline-offset: 2px;
+  }
+}
+
+/* Font utility classes */
+.font-baloo { font-family: var(--font-baloo); }
+.font-modak { font-family: var(--font-modak); }
+.font-yatra { font-family: var(--font-yatra); }
+.font-shrikhand { font-family: var(--font-shrikhand); }
+.font-bowlby { font-family: var(--font-bowlby); }
+.font-chango { font-family: var(--font-chango); }
+.font-rozha { font-family: var(--font-rozha); }
+.font-caveat { font-family: var(--font-caveat); }
+.font-marker { font-family: var(--font-marker); }
+.font-gochi { font-family: var(--font-gochi); }
+.font-mukta { font-family: var(--font-mukta); }
+
+/* Paper grain and static halftone overlays (pure CSS, zero external requests) */
+.paper-grain {
+  background-image:
+    radial-gradient(rgba(27, 18, 32, 0.055) 1px, transparent 1px),
+    radial-gradient(rgba(27, 18, 32, 0.035) 1px, transparent 1px);
+  background-size: 14px 14px, 23px 23px;
+  background-position: 0 0, 7px 9px;
+}
+
+.halftone-sky {
+  background-image: radial-gradient(rgba(255, 228, 92, 0.16) 1.5px, transparent 1.5px);
+  background-size: 16px 16px;
+}
+
+.halftone-dark {
+  background-image: radial-gradient(rgba(27, 18, 32, 0.11) 1.5px, transparent 1.5px);
+  background-size: 12px 12px;
+}
+
+/* Glitter-gold gradient (the single permitted gradient per section 4) */
+.glitter-gold {
+  background-image: linear-gradient(
+    118deg,
+    #b88412 0%,
+    #f9e286 24%,
+    #d7a92c 48%,
+    #fff4b8 62%,
+    #b68010 82%,
+    #f6d96a 100%
+  );
+  background-size: 220% 220%;
+}
+
+.glitter-shimmer {
+  position: relative;
+  overflow: hidden;
+}
+
+.glitter-shimmer::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: linear-gradient(
+    110deg,
+    transparent 25%,
+    rgba(255, 244, 184, 0.55) 45%,
+    rgba(215, 169, 44, 0.45) 50%,
+    transparent 68%
+  );
+  background-size: 240% 100%;
+  background-position: -120% 0;
+  pointer-events: none;
+  animation: gold-sweep 6s steps(24) infinite;
+}
+
+@keyframes gold-sweep {
+  0%, 72% { background-position: -120% 0; opacity: 0; }
+  75% { opacity: 1; }
+  96% { background-position: 140% 0; opacity: 1; }
+  100% { background-position: 140% 0; opacity: 0; }
+}
+
+/* Painted letterfills with solid fallback */
+.painted-blossom-pink {
+  color: #FFE45C;
+  background-color: #FF2E93;
+  background-image:
+    radial-gradient(circle at 22% 28%, #FFE45C 0 2.5px, transparent 2.8px),
+    radial-gradient(circle at 72% 65%, #F6EBD3 0 2px, transparent 2.3px),
+    radial-gradient(circle at 50% 50%, #FF2E93 0 100%);
+  background-size: 20px 20px;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.painted-stripes-peach {
+  color: #FFD1A9;
+  background-color: #FFD1A9;
+  background-image: repeating-linear-gradient(
+    -35deg,
+    #FFE45C 0 6px,
+    #FFD1A9 6px 13px,
+    #F6EBD3 13px 17px
+  );
+  background-size: 36px 36px;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: paint-shift 6s steps(8) infinite;
+}
+
+.painted-dots-cream {
+  color: #F6EBD3;
+  background-color: #F6EBD3;
+  background-image: radial-gradient(circle, #FFC800 0 2.2px, #F6EBD3 2.6px);
+  background-size: 14px 14px;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: paint-shift 7s steps(8) infinite;
+}
+
+.painted-blossom-sky {
+  color: #52C7FF;
+  background-color: #52C7FF;
+  background-image:
+    radial-gradient(circle at 30% 35%, #FFE45C 0 2px, transparent 2.4px),
+    radial-gradient(circle at 75% 70%, #F6EBD3 0 1.8px, transparent 2.2px);
+  background-size: 18px 18px;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+@keyframes paint-shift {
+  0% { background-position: 0 0; }
+  100% { background-position: 36px 18px; }
+}
+
+/* Stop-motion 3-frame boil (8 to 10 fps stepped) */
+@keyframes zine-boil {
+  0% { transform: translate3d(0, 0, 0) rotate(0deg) scale(1); }
+  33% { transform: translate3d(1px, -1px, 0) rotate(0.55deg) scale(1.008); }
+  66% { transform: translate3d(-1px, 1px, 0) rotate(-0.55deg) scale(0.992); }
+  100% { transform: translate3d(0, 0, 0) rotate(0deg) scale(1); }
+}
+
+.zine-boil {
+  animation: zine-boil 0.34s steps(1, end) infinite;
+  will-change: transform;
+}
+
+.zine-boil-slow {
+  animation: zine-boil 0.42s steps(1, end) infinite;
+  will-change: transform;
+}
+
+/* Sticker die-cut shell & peel corner */
+.sticker-card {
+  position: relative;
+  border: 6px solid #FFFFFF;
+  outline: 1.5px solid rgba(27, 18, 32, 0.18);
+  box-shadow: 4px 5px 0 rgba(27, 18, 32, 0.28);
+  transition: transform 0.18s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.18s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.sticker-card:hover {
+  box-shadow: 7px 9px 0 rgba(27, 18, 32, 0.32);
+}
+
+.sticker-peel {
+  position: relative;
+}
+
+.sticker-peel::after {
+  content: '';
+  position: absolute;
+  bottom: -1px;
+  right: -1px;
+  width: 0;
+  height: 0;
+  border-style: solid;
+  border-width: 0 0 0 0;
+  border-color: transparent transparent rgba(27, 18, 32, 0.18) #F6EBD3;
+  transition: border-width 0.18s cubic-bezier(0.16, 1, 0.3, 1);
+  pointer-events: none;
+}
+
+.sticker-peel:hover::after,
+.sticker-peel:focus-visible::after {
+  border-width: 0 0 22px 22px;
+}
+
+/* Hard doodle shadow helper */
+.doodle-box {
+  border: 2.5px solid var(--ink);
+  box-shadow: 5px 5px 0 var(--ink);
+}
+
+.doodle-box-sm {
+  border: 2px solid var(--ink);
+  box-shadow: 3px 3px 0 var(--ink);
+}
+
+/* Chasing bulb dots */
+@keyframes bulb-chase {
+  0%, 49% { opacity: 1; transform: scale(1.12); }
+  50%, 100% { opacity: 0.35; transform: scale(0.86); }
+}
+
+.bulb-dot {
+  animation: bulb-chase 0.9s steps(1, end) infinite;
+}
+
+.bulb-dot-alt {
+  animation: bulb-chase 0.9s steps(1, end) infinite;
+  animation-delay: 0.45s;
+}
+
+/* Tilted ticker marquee */
+@keyframes ticker-scroll {
+  0% { transform: translate3d(0, 0, 0); }
+  100% { transform: translate3d(-50%, 0, 0); }
+}
+
+.ticker-track {
+  display: flex;
+  width: max-content;
+  animation: ticker-scroll 22s linear infinite;
+  will-change: transform;
+}
+
+.ticker-track-slow {
+  display: flex;
+  width: max-content;
+  animation: ticker-scroll 30s linear infinite;
+  will-change: transform;
+}
+
+/* Typing dots */
+@keyframes typing-dot {
+  0%, 60%, 100% { transform: translateY(0); opacity: 0.45; }
+  30% { transform: translateY(-5px); opacity: 1; }
+}
+
+.typing-dot-1 { animation: typing-dot 0.6s steps(2) infinite 0s; }
+.typing-dot-2 { animation: typing-dot 0.6s steps(2) infinite 0.15s; }
+.typing-dot-3 { animation: typing-dot 0.6s steps(2) infinite 0.3s; }
+
+/* Tape wobble */
+@keyframes tape-wobble {
+  0%, 100% { transform: rotate(-5deg); }
+  50% { transform: rotate(-3.5deg); }
+}
+
+.tape-strip {
+  background-color: rgba(246, 235, 211, 0.82);
+  border: 1px dashed rgba(27, 18, 32, 0.25);
+  box-shadow: 0 2px 0 rgba(27, 18, 32, 0.14);
+}
+
+/* Sticker slap burst */
+@keyframes pow-burst {
+  0% { transform: scale(0.3) rotate(-12deg); opacity: 1; }
+  60% { transform: scale(1.25) rotate(8deg); opacity: 1; }
+  100% { transform: scale(1.5) rotate(14deg); opacity: 0; }
+}
+
+.pow-burst {
+  animation: pow-burst 0.48s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Wheel spin for PortfolioDoor bus */
+@keyframes wheel-spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.wheel-spin {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: wheel-spin 2.2s linear infinite;
+}
+
+/* Record spin for Playlist */
+.record-spin {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: wheel-spin 3.8s linear infinite;
+}
+
+/* Twinkle steps for Khuli Khidki */
+@keyframes star-twinkle {
+  0%, 49% { opacity: 1; transform: scale(1.15); }
+  50%, 100% { opacity: 0.35; transform: scale(0.8); }
+}
+
+.star-twinkle {
+  animation: star-twinkle 1.4s steps(1, end) infinite;
+}
+
+/* Torn-paper boundary clip paths (unique polygons per section boundary) */
+.tear-top-a {
+  clip-path: polygon(0 18px, 4% 4px, 9% 16px, 14% 2px, 20% 17px, 26% 6px, 33% 19px, 39% 3px, 46% 15px, 52% 1px, 58% 18px, 65% 5px, 71% 16px, 78% 2px, 84% 17px, 90% 6px, 96% 15px, 100% 3px, 100% 100%, 0 100%);
+}
+
+.tear-top-b {
+  clip-path: polygon(0 6px, 6% 19px, 12% 4px, 18% 15px, 25% 2px, 31% 18px, 38% 7px, 45% 19px, 51% 3px, 59% 16px, 66% 5px, 73% 18px, 80% 3px, 87% 16px, 93% 4px, 100% 17px, 100% 100%, 0 100%);
+}
+
+.tear-top-c {
+  clip-path: polygon(0 15px, 5% 3px, 11% 18px, 17% 6px, 23% 14px, 29% 1px, 36% 17px, 42% 4px, 49% 16px, 56% 5px, 63% 19px, 70% 2px, 77% 15px, 83% 6px, 91% 18px, 97% 3px, 100% 14px, 100% 100%, 0 100%);
+}
+
+/* Pause loops when off-screen or tab hidden */
+.loops-paused,
+.loops-paused * {
+  animation-play-state: paused !important;
+}
+
+/* Below-the-fold performance */
+.section-cv {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 760px;
+}
+
+/* Progressive enhancement: only hide scroll-reveal targets once JS is hydrated */
+html.js-ready [data-reveal="pending"] {
+  opacity: 0;
+  transform: translate3d(0, 20px, 0) scale(0.96);
+}
+
+/* Static / reduced-motion tier */
+html.tier-static *,
+html.tier-static *::before,
+html.tier-static *::after {
+  animation-duration: 0.001ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 150ms !important;
+}
+
+html.tier-static [data-reveal="pending"] {
+  opacity: 1 !important;
+  transform: none !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 150ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  [data-reveal="pending"] {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+
+/* Low tier disables non-hero boil */
+html.tier-low .non-hero-boil {
+  animation: none !important;
+}
+
+/* Safe area padding for fixed controls */
+.safe-bottom-right {
+  bottom: max(1rem, env(safe-area-inset-bottom));
+  right: max(1rem, env(safe-area-inset-right));
+}
+
+/* Custom doodle hand cursor on fine-pointer high/mid desktop */
+html.has-doodle-cursor,
+html.has-doodle-cursor a,
+html.has-doodle-cursor button {
+  cursor: none;
+}
+
+/* Book 3D perspective helpers */
+.book-stage {
+  perspective: 1100px;
+}
+
+.book-cover-3d {
+  transform-style: preserve-3d;
+  transform-origin: left center;
+  transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.book-stage:hover .book-cover-3d,
+.book-stage[data-open="true"] .book-cover-3d {
+  transform: rotateY(-28deg);
+}
+
+@keyframes chai-fall {
+  0% { transform: translate3d(0, -10vh, 0) rotate(-12deg); opacity: 1; }
+  100% { transform: translate3d(0, 112vh, 0) rotate(22deg); opacity: 0.9; }
+}

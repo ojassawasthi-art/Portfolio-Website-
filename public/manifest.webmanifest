@@ -1,0 +1,16 @@
+{
+  "name": "Ojas Awasthi | Personal Website",
+  "short_name": "Ojas Awasthi",
+  "description": "The personal website of Ojas Awasthi from Lucknow: his story, books, interests and ways to reach him.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F6EBD3",
+  "theme_color": "#FF2E93",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
